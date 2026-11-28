@@ -2,7 +2,7 @@
 <idea-plugin>
     <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
     <id>com.github.avenue9977.darkpurpleislands</id>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
@@ -12,14 +12,14 @@
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
     <vendor url="https://github.com/avenue9977/dark-purple-islands-theme" email="nikola.chetelyazov@gmail.com">Nikola Chetelyazov</vendor>
 
-    <idea-version since-build="252.25557"/>
+    <!-- Compatibility range (since-build) is set in build.gradle.kts and patched in at build time. -->
 
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
     <description><![CDATA[
         A dark purple theme with Islands UX design for a modern, immersive coding experience.<br><br>
         Based on the popular <a href="https://plugins.jetbrains.com/plugin/12100-dark-purple-theme">Dark Purple Theme</a>
-        by Olga Berdnikova, redesigned for the Islands interface introduced in IntelliJ 2024+.<br><br>
+        by Olga Berdnikova, redesigned for the Islands interface of IntelliJ 2025.3+.<br><br>
         <ul>
           <li>Full Islands UX layout with floating tool windows and transparent borders</li>
           <li>Deep purple editor background with vivid purple accents and selections</li>
@@ -31,14 +31,20 @@
         <a href="https://github.com/avenue9977/dark-purple-islands-theme/issues">Report an issue</a>  |  <a href="https://github.com/avenue9977/dark-purple-islands-theme">On GitHub</a>  |  <a href="https://plugins.jetbrains.com/docs/intellij/themes-getting-started.html">How to make a theme</a>
   <br/><br/><br/>
 
-  <img src="https://github.com/avenue9977/dark-purple-islands-theme/blob/main/screenshots/editor.png" border="0" width="700" alt="Editor screenshot">
+  <img src="https://raw.githubusercontent.com/avenue9977/dark-purple-islands-theme/main/screenshots/editor.png" border="0" width="700" alt="Editor screenshot">
   <br/>
-  <img src="https://github.com/avenue9977/dark-purple-islands-theme/blob/main/screenshots/settings.png" border="0" width="700" alt="Settings screenshot">
+  <img src="https://raw.githubusercontent.com/avenue9977/dark-purple-islands-theme/main/screenshots/settings.png" border="0" width="700" alt="Settings screenshot">
     ]]></description>
 
     <!-- Short summary of new features and bugfixes in the latest plugin version.
          Displayed on the Plugin Page and IDE Plugin Manager. Simple HTML elements can be included between <![CDATA[  ]]> tags. -->
     <change-notes><![CDATA[
+        <b>1.0.1</b>
+        <ul>
+          <li>Now requires IntelliJ 2025.3+, where the Islands Dark parent theme is available</li>
+          <li>Fixed checkbox icon colors not applying in the new UI</li>
+          <li>Fixed screenshots not showing on the plugin page</li>
+        </ul>
         <b>1.0.0</b>
         <ul>
           <li>Initial release with full Islands UX support</li>

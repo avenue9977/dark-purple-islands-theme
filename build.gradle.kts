@@ -1,9 +1,9 @@
 plugins {
-    id("org.jetbrains.intellij.platform") version "2.2.1"
+    id("org.jetbrains.intellij.platform") version "2.20.1"
 }
 
-group   = "com.github.darkpurpleislands"
-version = "1.0.0"
+group   = "com.github.avenue9977"
+version = "1.0.1"
 
 repositories {
     mavenCentral()
@@ -14,16 +14,18 @@ repositories {
 
 dependencies {
     intellijPlatform {
-        // Build against IntelliJ IDEA Community 2024.3
-        intellijIdeaCommunity("2024.3")
+        // Build against IntelliJ IDEA 2025.3 (unified distribution; first release where "Islands Dark" is the recommended parent)
+        intellijIdea("2025.3")
     }
 }
 
 intellijPlatform {
     pluginConfiguration {
         ideaVersion {
-            // Islands UX requires 2024.1+; no upper bound so the theme works on future IDEs
-            sinceBuild = "241"
+            // Single source of truth for compatibility (plugin.xml has no <idea-version>).
+            // parentTheme "Islands Dark" exists from 252.26830 (2025.2.4); JetBrains recommends 2025.3+.
+            // No upper bound so the theme works on future IDEs.
+            sinceBuild = "253"
             untilBuild = provider { null }
         }
     }

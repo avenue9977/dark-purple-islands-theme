@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-**Dark Purple Islands** is a JetBrains IntelliJ IDEA UI theme plugin. It provides a dark purple color scheme with Islands UX design, targeting IntelliJ 2024.1+. It is a pure resource/configuration project — there is no application code (no Kotlin/Java source files).
+**Dark Purple Islands** is a JetBrains IntelliJ IDEA UI theme plugin. It provides a dark purple color scheme with Islands UX design, targeting IntelliJ 2025.3+. It is a pure resource/configuration project — there is no application code (no Kotlin/Java source files).
 
 - **Author:** Nikola Chetelyazov
 - **Plugin ID:** `com.github.avenue9977.darkpurpleislands`
@@ -12,9 +12,9 @@
 ## Tech Stack
 
 - **Build system:** Gradle 9.0 with Kotlin DSL (`build.gradle.kts`)
-- **Gradle plugin:** `org.jetbrains.intellij.platform` v2.2.1
-- **Target platform:** IntelliJ IDEA Community 2024.3
-- **Compatibility:** `since-build` 252.25557 (defined in `plugin.xml`); build.gradle.kts sets `sinceBuild = "241"` with no upper bound
+- **Gradle plugin:** `org.jetbrains.intellij.platform` v2.20.1 (requires Gradle 9.0+)
+- **Target platform:** IntelliJ IDEA 2025.3 (`intellijIdea("2025.3")` — the unified distribution; `intellijIdeaCommunity` doesn't exist for 2025.3+)
+- **Compatibility:** `sinceBuild = "253"` in `build.gradle.kts`, no upper bound. This is the only place it's set: `plugin.xml` has no `<idea-version>`, and `patchPluginXml` writes it in at build time. The parent theme id `"Islands Dark"` only exists from build 252.26830 (2025.2.4) onward; earlier 2025.2 builds call it `"Many Islands Dark"`.
 - **Parent theme:** Islands Dark
 - **Parent color scheme:** Darcula
 
@@ -43,7 +43,7 @@ There is **no `src/` directory**. The `sourceSets.main.resources` is pointed at 
 ## Key Files
 
 ### `resources/META-INF/plugin.xml`
-Plugin manifest. Declares the plugin ID, version, vendor info, compatibility range, dependency on `com.intellij.modules.platform`, and registers the theme via `<themeProvider>`.
+Plugin manifest. Declares the plugin ID, version, vendor info, dependency on `com.intellij.modules.platform`, and registers the theme via `<themeProvider>`.
 
 ### `resources/theme/darkpurpleislands.theme.json`
 The main UI theme file. Contains:

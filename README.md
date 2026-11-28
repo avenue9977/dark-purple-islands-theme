@@ -1,8 +1,8 @@
 # Dark Purple Islands
 
-A dark purple theme with Islands UX design for JetBrains IDEs. For version 2024.1 and above.
+A dark purple theme with Islands UX design for JetBrains IDEs. For version 2025.3 and above.
 
-Based on the original [Dark Purple Theme](https://plugins.jetbrains.com/plugin/12100-dark-purple-theme) by Olga Berdnikova, redesigned for the Islands interface introduced in IntelliJ 2024+.
+Based on the original [Dark Purple Theme](https://plugins.jetbrains.com/plugin/12100-dark-purple-theme) by Olga Berdnikova, redesigned for the Islands interface of IntelliJ 2025.3+.
 
 ## Features
 
