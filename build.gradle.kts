@@ -3,7 +3,7 @@ plugins {
 }
 
 group   = "com.github.avenue9977"
-version = "1.0.1"
+version = "1.1.0"
 
 repositories {
     mavenCentral()

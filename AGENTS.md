@@ -16,7 +16,7 @@
 - **Target platform:** IntelliJ IDEA 2025.3 (`intellijIdea("2025.3")` — the unified distribution; `intellijIdeaCommunity` doesn't exist for 2025.3+)
 - **Compatibility:** `sinceBuild = "253"` in `build.gradle.kts`, no upper bound. This is the only place it's set: `plugin.xml` has no `<idea-version>`, and `patchPluginXml` writes it in at build time. The parent theme id `"Islands Dark"` only exists from build 252.26830 (2025.2.4) onward; earlier 2025.2 builds call it `"Many Islands Dark"`.
 - **Parent theme:** Islands Dark
-- **Parent color scheme:** Darcula
+- **Parent color scheme:** Islands Dark
 
 ## Project Structure
 
@@ -48,13 +48,13 @@ Plugin manifest. Declares the plugin ID, version, vendor info, dependency on `co
 ### `resources/theme/darkpurpleislands.theme.json`
 The main UI theme file. Contains:
 - **`colors`** block — named color variables (prefixed `dp`) reused throughout
-- **`ui`** block — component-level style overrides (buttons, tabs, tool windows, popups, editor chrome, Islands-specific settings like `Island.arc`, `Island.borderWidth`)
+- **`ui`** block — component-level style overrides (buttons, tabs, tool windows, popups, editor chrome, Islands-specific settings such as `Island.borderColor`; arc and border width are inherited from Islands Dark and deliberately not restated)
 - **`icons.ColorPalette`** — icon tinting overrides
 
 The theme sets `"parentTheme": "Islands Dark"` and `"dark": true`.
 
 ### `resources/theme/darkPurpleScheme.xml`
-The editor color scheme (XML, `parent_scheme="Darcula"`). Defines:
+The editor color scheme (XML, `parent_scheme="Islands Dark"`; popup, hint, notification, scrollbar and FILESTATUS colors are pinned explicitly so the parent can't override them). Defines:
 - Gutter colors (line numbers, caret row, indent guides, VCS annotations)
 - Syntax highlighting for default token types (keywords, strings, numbers, operators, types, functions, fields, constants, comments, annotations)
 - HTML/XML/CSS-specific colors

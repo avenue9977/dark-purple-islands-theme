@@ -2,7 +2,7 @@
 <idea-plugin>
     <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
     <id>com.github.avenue9977.darkpurpleislands</id>
-    <version>1.0.1</version>
+    <version>1.1.0</version>
 
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
@@ -23,10 +23,11 @@
         <ul>
           <li>Full Islands UX layout with floating tool windows and transparent borders</li>
           <li>Deep purple editor background with vivid purple accents and selections</li>
-          <li>Matching syntax highlighting for all major languages</li>
+          <li>Matching syntax highlighting for common languages</li>
           <li>Consistent colors across editor, terminal, diff viewer, and Git log</li>
           <li>Custom icon color palette tuned to the purple theme</li>
         </ul>
+        Syntax colors based on Material Theme (Palenight).<br><br>
 
         <a href="https://github.com/avenue9977/dark-purple-islands-theme/issues">Report an issue</a>  |  <a href="https://github.com/avenue9977/dark-purple-islands-theme">On GitHub</a>  |  <a href="https://plugins.jetbrains.com/docs/intellij/themes-getting-started.html">How to make a theme</a>
   <br/><br/><br/>
@@ -39,6 +40,15 @@
     <!-- Short summary of new features and bugfixes in the latest plugin version.
          Displayed on the Plugin Page and IDE Plugin Manager. Simple HTML elements can be included between <![CDATA[  ]]> tags. -->
     <change-notes><![CDATA[
+        <b>1.1.0</b>
+        <ul>
+          <li>Floating Islands: a darker frame (toolbar, tool window stripes and status bar stay dark in the active window), lighter islands, and raised popups</li>
+          <li>WCAG fixes for secondary text, focus rings, links, errors, tabs, checkboxes and comments</li>
+          <li>Editor errors, warnings and deprecations now use the theme colors (fixed scheme keys)</li>
+          <li>Breadcrumbs, search highlights, the gutter and diff are retuned</li>
+          <li>The editor scheme is now based on Islands Dark</li>
+          <li>Removed dead and restated theme keys</li>
+        </ul>
         <b>1.0.1</b>
         <ul>
           <li>Now requires IntelliJ 2025.3+, where the Islands Dark parent theme is available</li>
