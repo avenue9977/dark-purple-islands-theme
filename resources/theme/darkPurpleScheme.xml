@@ -10,8 +10,8 @@
   <!-- ── Gutter / editor chrome ── -->
   <colors>
     <option name="CARET_COLOR"                      value="D0D0D9"/>
-    <option name="CARET_ROW_COLOR"                  value="36314B"/>
-    <option name="CONSOLE_BACKGROUND_KEY"           value="262533"/>
+    <option name="CARET_ROW_COLOR"                  value="322E48"/>
+    <option name="CONSOLE_BACKGROUND_KEY"           value="222130"/>
     <option name="FOLDED_TEXT_BORDER_COLOR"         value="3d3952"/>
     <option name="INDENT_GUIDE"                     value="3d3952"/>
     <option name="SELECTED_INDENT_GUIDE"            value="9556CC"/>
@@ -65,7 +65,7 @@
     <option name="TEXT">
       <value>
         <option name="FOREGROUND" value="D0D0D9"/>
-        <option name="BACKGROUND" value="262533"/>
+        <option name="BACKGROUND" value="222130"/>
       </value>
     </option>
 

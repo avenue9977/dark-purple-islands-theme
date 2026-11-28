@@ -6,7 +6,7 @@
     "parentTheme": "Islands Dark",
     "colors": {
         "dpBg": "#2C2C3B",
-        "dpEditorBg": "#262533",
+        "dpEditorBg": "#222130",
         "dpFg": "#D0D0D9",
         "dpInfoFg": "#A6A3BB",
         "dpPurple": "#713a91",
@@ -40,7 +40,7 @@
         "dpLink": "#8CB3FF",
         "dpUnderline": "#A05AD3",
         "dpFieldBorder": "#83819A",
-        "dpHoverOverlay": "#FFFFFF0F",
+        "dpHoverOverlay": "#FFFFFF10",
         "dpTabHover": "#dfb3ff1a",
         "dpScrollThumb": "#8F8CA2BF",
         "dpSelText": "#69418c",

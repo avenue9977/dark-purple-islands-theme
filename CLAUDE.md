@@ -9,7 +9,7 @@
 - **Hex format differs by file.** The theme JSON uses `#RRGGBB` or `#RRGGBBAA`, or a `dp*` color name. A value without `#` still works but logs a warning. The scheme XML uses bare `RRGGBB` with no `#`.
 - **Hex case in `ui` is lowercase** (`#4e4b61`). The `colors` block and `icons.ColorPalette` currently mix cases, so match the surrounding block.
 - **`icons.ColorPalette` values are literal hex, not `dp*` names**, because `dp*` names aren't verified to resolve there. Keep them in sync by hand, e.g. `Checkbox.Background.Disabled` `#2C2C3B` is `dpBg`.
-- **The scheme XML mirrors some theme JSON values by hand**: editor bg `262533`, raised popup `3D364D`, secondary text `A6A3BB`, and the focus/selection purples. When you change the matching `dp*` token, update the scheme too.
+- **The scheme XML mirrors some theme JSON values by hand**: editor bg `222130`, raised popup `3D364D`, secondary text `A6A3BB`, and the focus/selection purples. When you change the matching `dp*` token, update the scheme too.
 - `ui` values that are colors should use a `dp*` name from `colors` where one exists. Add a new `dp*` name if a hex value repeats.
 - `.gitignore` excludes `*.jar` but re-includes `gradle/wrapper/gradle-wrapper.jar`, and the wrapper needs that jar. Build output (`*.zip`) and IDE module files (`*.iml`) are ignored, so don't commit them.
 
